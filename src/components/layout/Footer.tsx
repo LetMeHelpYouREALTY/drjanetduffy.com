@@ -51,12 +51,9 @@ export function Footer() {
                 </a>
               </div>
               <div>
-                <p className="mb-1 font-semibold text-white">Office</p>
-                <p>{siteConfig.address.street}</p>
-                <p>
-                  {siteConfig.address.city}, {siteConfig.address.region}{' '}
-                  {siteConfig.address.postalCode}
-                </p>
+                <p className="mb-1 font-semibold text-white">Brokerage</p>
+                <p>{siteConfig.brokerage}</p>
+                <p>License {siteConfig.license}</p>
               </div>
             </div>
           </div>

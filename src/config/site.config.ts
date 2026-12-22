@@ -14,10 +14,8 @@ export const siteConfig = {
   brokerageUrl: 'https://www.bhhsnv.com',
   realScoutAgentId: 'QWdlbnQtMjI1MDUw',
   address: {
-    street: '1980 Festival Plaza Drive, Suite 300',
     city: 'Las Vegas',
     region: 'NV',
-    postalCode: '89135',
     country: 'US',
   },
   hours: 'Mo-Su 08:00-20:00',

@@ -38,8 +38,7 @@ export default function ContactPage() {
         </div>
 
         <p className="mb-8 text-sm text-gray-500">
-          Office: {siteConfig.address.street}, {siteConfig.address.city},{' '}
-          {siteConfig.address.region} {siteConfig.address.postalCode}
+          {siteConfig.brokerage} · License {siteConfig.license}
         </p>
 
         <CalendlyEmbed

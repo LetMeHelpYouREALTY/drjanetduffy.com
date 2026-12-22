@@ -65,10 +65,8 @@ export const globalSchemaGraph = [
     image: `${siteConfig.url}${siteConfig.ogImage}`,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: siteConfig.address.street,
       addressLocality: siteConfig.address.city,
       addressRegion: siteConfig.address.region,
-      postalCode: siteConfig.address.postalCode,
       addressCountry: siteConfig.address.country,
     },
     openingHours: siteConfig.hours,

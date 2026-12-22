@@ -147,8 +147,7 @@ export function GeoAreaPage({ area }: GeoAreaPageProps) {
           </h2>
           <p className="mb-6 text-gray-600">
             {siteConfig.name}, {siteConfig.brokerage} · License {siteConfig.license} ·{' '}
-            {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.region}{' '}
-            {siteConfig.address.postalCode} · {siteConfig.phone}
+            {siteConfig.phone}
           </p>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             {area.services.map((service) => (
