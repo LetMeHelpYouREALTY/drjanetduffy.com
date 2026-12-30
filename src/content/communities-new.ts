@@ -113,7 +113,7 @@ export const newCommunities: GeoArea[] = [
       {
         title: 'Selling in Providence',
         paragraphs: [
-          'The winning positioning highlights what new construction can’t match — established parks outside the front door, completed yards, and immediate occupancy — quantified against builder pricing up the road.',
+          'The winning positioning highlights what new construction can’t match — mature parks outside the front door, completed yards, and immediate occupancy — quantified against builder pricing up the road.',
         ],
       },
     ],
@@ -210,7 +210,7 @@ export const newCommunities: GeoArea[] = [
     title: 'Aliante Homes for Sale | North Las Vegas 89084 | Dr. Janet Duffy REALTOR®',
     description:
       'Aliante real estate (89084) with Dr. Janet Duffy, REALTOR®. Golf-course homes at Aliante Golf Club, Nature Discovery Park neighborhoods, and Sun City Aliante 55+ living. Call (702) 766-7668.',
-    lead: 'Aliante is North Las Vegas’s established master plan — 1,900 acres around the Aliante Golf Club, the dinosaur-themed Nature Discovery Park, and the age-qualified Sun City Aliante neighborhood.',
+    lead: 'Aliante is a North Las Vegas master plan with mature landscaping — 1,900 acres around the Aliante Golf Club, the dinosaur-themed Nature Discovery Park, and the age-qualified Sun City Aliante neighborhood.',
     hero: {
       src: '/images/communities/aliante.jpg',
       alt: 'Golf course and homes at dusk in Aliante, North Las Vegas',
@@ -226,7 +226,7 @@ export const newCommunities: GeoArea[] = [
     ],
     sections: [
       {
-        title: 'The established choice in the north valley',
+        title: 'Mature landscaping in the north valley',
         paragraphs: [
           'Aliante built out through the 2000s, so buyers get mature landscaping, a complete park network, and a proven HOA track record — attributes the newer plans nearby are still growing into. Golf-frontage homes line Aliante Golf Club, while interior villages offer single- and two-story production plans.',
           'Sun City Aliante provides an age-qualified 55+ option with its own recreation center, and the Deer Springs Town Center corridor covers retail. The 215 Beltway’s northern arc connects Aliante west toward Centennial Hills in minutes.',
@@ -243,7 +243,7 @@ export const newCommunities: GeoArea[] = [
       {
         title: 'Selling in Aliante',
         paragraphs: [
-          'Against heavy new-build competition nearby, Aliante listings win on maturity: established golf and park views, finished yards, and known HOA costs — packaged with photography that shows what a decade of landscape growth actually looks like.',
+          'Against heavy new-build competition nearby, Aliante listings win on maturity: mature golf and park views, finished yards, and known HOA costs — packaged with photography that shows what a decade of landscape growth actually looks like.',
         ],
       },
     ],

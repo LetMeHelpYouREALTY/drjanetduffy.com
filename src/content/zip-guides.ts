@@ -86,7 +86,7 @@ export const zipGuides: GeoArea[] = [
       {
         title: 'What defines 89144',
         paragraphs: [
-          'This zip trades youth for maturity: full-canopy trees, established village centers, and some of Summerlin’s best trail connectivity. Housing runs from gated enclaves to production single-stories, with lot sizes that often beat what newer villages offer at similar footage.',
+          'This zip trades youth for maturity: full-canopy trees, mature village centers, and some of Summerlin’s best trail connectivity. Housing runs from gated enclaves to production single-stories, with lot sizes that often beat what newer villages offer at similar footage.',
           'Summerlin Hospital and the Town Center professional corridor make this a favorite for medical professionals; Downtown Summerlin’s dining and Las Vegas Ballpark sit minutes south.',
         ],
       },
@@ -254,7 +254,7 @@ export const zipGuides: GeoArea[] = [
     zips: ['89166'],
     facts: [
       { label: 'Area', value: 'Upper northwest — US-95 at Skye Canyon Park Dr / Grand Teton' },
-      { label: 'Master plans', value: 'Skye Canyon (active builds) and Providence (established)' },
+      { label: 'Master plans', value: 'Skye Canyon (active builds) and Providence (mature landscaping)' },
       { label: 'Mountain access', value: 'Fastest valley zip to Mount Charleston and Lee Canyon' },
       { label: 'Housing era', value: '2006–current; strong new-construction share' },
       { label: 'Elevation', value: 'Among the highest residential zips in the valley' },

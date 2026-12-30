@@ -167,7 +167,7 @@ export const menuStructure = {
     {
       name: 'Centennial Hills',
       href: '/communities/centennial-hills',
-      description: 'Newer master-planned communities with excellent schools and value',
+      description: 'Newer master-planned communities with parks and trails',
       icon: '⛰️'
     },
     {
@@ -179,13 +179,13 @@ export const menuStructure = {
     {
       name: 'Henderson',
       href: '/communities/henderson',
-      description: 'Family-friendly area with excellent schools and safe neighborhoods',
+      description: 'Master-planned neighborhoods with parks, trails and mountain views',
       icon: '🏞️'
     },
     {
       name: 'Green Valley',
       href: '/communities/green-valley',
-      description: 'Established neighborhood with mature trees and strong community',
+      description: 'Neighborhood with mature trees and parks',
       icon: '🌳'
     },
     {

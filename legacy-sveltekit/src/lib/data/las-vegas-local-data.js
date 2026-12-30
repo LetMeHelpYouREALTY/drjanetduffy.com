@@ -159,7 +159,7 @@ export const lasVegasLocalData = {
 			'Newer construction (most built after 2000)',
 			'Master-planned with parks and trails',
 			'Strong appreciation (7-9% annually)',
-			'Excellent schools',
+			'Named CCSD schools (check zoning with CCSD)',
 			'Close to shopping and dining'
 		],
 		comparison: {
@@ -195,7 +195,7 @@ export const lasVegasLocalData = {
 			greenValleyRanch: {
 				name: 'Green Valley Ranch',
 				priceRange: { min: 500000, max: 800000 },
-				features: ['Tree-lined streets', 'Established schools', 'Family-friendly']
+				features: ['Tree-lined streets', 'Mature landscaping', 'Parks and trails']
 			},
 			sevenHills: {
 				name: 'Seven Hills',
